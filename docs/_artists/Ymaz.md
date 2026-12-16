@@ -9,8 +9,8 @@ tags:
   - instrumentiste
 skills: 
   - musicienne
-  - compositrice
-  - interprète
+  - claviers
+  - MAO
 location:
   - Pays de la Loire
   - Bretagne
