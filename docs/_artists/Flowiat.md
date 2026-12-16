@@ -9,7 +9,8 @@ tags:
   - selecta
 skills: 
   - selectress
-  - organisatrice / programmatrice
+  - organisatrice
+  - programmatrice
   - photographe
 location:
   - Occitanie
